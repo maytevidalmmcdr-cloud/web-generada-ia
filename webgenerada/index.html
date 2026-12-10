@@ -3,87 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tu Título</title>
+    <title>MI PROYECTO CON IA</title>
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            line-height: 1.6;
+            background-color: #f4f4f4;
         }
-        header {
-            background-color: #4a148c; /* Morado */
+        .header {
+            background-color: #e04040;
             color: #fff;
             text-align: center;
-            padding: 1em 0;
+            padding: 20px 0;
         }
-        nav ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        nav ul li {
-            display: inline;
-            margin: 0 10px;
-        }
-        nav ul li a {
-            text-decoration: none;
+        h1 {
             color: #fff;
+            font-size: 36px;
         }
-        main {
+        .projects {
             padding: 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
         }
-        section.testimonios {
-            background-color: #f8f9fa;
+        .project {
+            background-color: #fff;
+            margin: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
             padding: 20px;
+            text-align: center;
+            width: calc(50% - 20px);
         }
-        .testimonial {
-            margin-bottom: 20px;
-            padding: 10px;
-            border: 1px solid #ddd;
-            border-radius: 5px;
+        .project img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        .project h2 {
+            font-size: 24px;
+        }
+        .project p {
+            font-size: 16px;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Tu Título</h1>
-        <nav>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section id="inicio">
-            <h2>Bienvenido a Tu Sitio</h2>
-            <p>Este es el contenido de la sección de inicio.</p>
-        </section>
-
-        <section id="servicios">
-            <h2>Nuestros Servicios</h2>
-            <p>Aquí puedes describir tus servicios o productos.</p>
-        </section>
-
-        <section id="contacto">
-            <h2>Contáctanos</h2>
-            <p>Encuentra información sobre cómo comunicarte con nosotros.</p>
-        </section>
-
-        <section class="testimonios">
-            <h2>Testimonios de Clientes</h2>
-            <div class="testimonial">
-                <p>"¡Qué buen servicio! Estoy muy satisfecho con su atención."</p>
-                <cite>- Cliente A</cite>
-            </div>
-            <div class="testimonial">
-                <p>"Excelente servicio y asistencia. Recomendaría a todos."</p>
-                <cite>- Cliente B</cite>
-            </div>
-            <!-- Más testimonios aquí -->
-        </section>
-    </main>
+    <div class="header">
+        <h1>MI PROYECTO CON IA</h1>
+    </div>
+    <div class="projects">
+        <div class="project">
+            <img src="path/to/project1.jpg" alt="Project 1">
+            <h2>Nombre del Proyecto 1</h2>
+            <p>Descripción corta del proyecto 1.</p>
+        </div>
+        <div class="project">
+            <img src="path/to/project2.jpg" alt="Project 2">
+            <h2>Nombre del Proyecto 2</h2>
+            <p>Descripción corta del proyecto 2.</p>
+        </div>
+    </div>
 </body>
 </html>
+```
+
+Asegúrate de reemplazar `path/to/project1.jpg` y `path/to/project2.jpg` con la ruta a tus imágenes de proyectos reales.
