@@ -3,40 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Sencilla Página</title>
+    <title>Pastelería</title>
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            background-color: #f4f4f9;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+        }
+        nav {
             display: flex;
             justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background-color: #f0f0f0;
+            background-color: #4CAF50;
+            padding: 0.5em 0;
         }
-        .container {
-            text-align: center;
-            background-color: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        nav a {
+            padding: 0.8em 1.5em;
+            color: #fff;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #45a049;
+        }
+        main {
+            padding: 2em;
         }
         h1 {
-            color: #333;
+            text-align: center;
         }
-        p {
-            color: #666;
+        .product {
+            background-color: #fff;
+            margin: 1em 0;
+            padding: 1em;
+            border: 1px solid #ddd;
+        }
+        .product img {
+            max-width: 100%;
+            height: auto;
+        }
+        .product h2 {
+            margin: 0 0 1em;
+        }
+        .product p {
+            font-size: 0.9em;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Bienvenido a la Sencilla Página</h1>
-        <p>Esta es una página simple creada con HTML y CSS.</p>
-    </div>
+    <header>
+        <h1>¡Bienvenido a nuestra Pastelería!</h1>
+    </header>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Menú</a>
+        <a href="#">Contacto</a>
+    </nav>
+    <main>
+        <h2>Nuestros Productos</h2>
+        <div class="product">
+            <img src="path/to/image1.jpg" alt="Producto 1">
+            <h2>Descripción del Producto 1</h2>
+            <p>Detalles del producto 1...</p>
+        </div>
+        <div class="product">
+            <img src="path/to/image2.jpg" alt="Producto 2">
+            <h2>Descripción del Producto 2</h2>
+            <p>Detalles del producto 2...</p>
+        </div>
+        <div class="product">
+            <img src="path/to/image3.jpg" alt="Producto 3">
+            <h2>Descripción del Producto 3</h2>
+            <p>Detalles del producto 3...</p>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Pastelería. Todos los derechos reservados.</p>
+    </footer>
 </body>
 </html>
 ```
 
-Este código HTML crea una página con un título centrado y un párrafo de contenido. La página tiene un diseño simple y minimalista, con un fondo gris claro y bordes redondeados para dar un aspecto profesional.
+Este código HTML crea una página básica de pastelería con una cabecera, menú, sección de productos y un pie de página.
