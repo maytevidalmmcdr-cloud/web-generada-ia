@@ -3,90 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sitio Web Ejemplo</title>
+    <title>My Website</title>
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            line-height: 1.6;
         }
         header {
-            background-color: #4B0082;
+            background-color: #500;
             color: #fff;
-            text-align: center;
             padding: 1em 0;
+            text-align: center;
         }
         nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
             display: flex;
-            justify-content: center;
         }
-        nav a {
-            display: block;
-            padding: 10px 20px;
-            text-decoration: none;
+        nav ul li {
+            margin: 0 1em;
+        }
+        nav ul li a {
             color: #fff;
-            font-weight: bold;
-        }
-        nav a:hover {
-            background-color: #3B0061;
+            text-decoration: none;
         }
         main {
-            padding: 20px;
+            padding: 1em;
         }
         .testimonials {
-            display: flex;
-            justify-content: space-around;
-            margin-top: 20px;
+            margin-top: 2em;
         }
-        .testimonial {
-            border: 1px solid #ddd;
-            padding: 20px;
-            width: 300px;
+        .testimonials h2 {
+            color: #500;
         }
-        .testimonial p {
+        .testimonials ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .testimonials ul li {
+            background-color: #f9f9f9;
+            padding: 1em;
+            margin-bottom: 1em;
+            border-radius: 8px;
+        }
+        .testimonials ul li p {
             margin: 0;
-        }
-        .testimonial img {
-            width: 100%;
-            border-radius: 50%;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Sitio Web Ejemplo</h1>
+        <h1>My Website</h1>
     </header>
     <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#contacto">Contacto</a>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
     </nav>
     <main>
         <section id="inicio">
-            <h2>Bienvenido a nuestra página web</h2>
-            <p>Descubre todo lo que necesitas en nuestro sitio web.</p>
+            <h2>Bienvenido a mi sitio web</h2>
+            <p>Este es el encabezado morado de la página web.</p>
         </section>
         <section id="servicios">
-            <h2>Nuestros Servicios</h2>
-            <p>Aquí encontrarás información sobre nuestros servicios.</p>
+            <h2>Nuestros servicios</h2>
+            <p>Aquí puedes encontrar la información de nuestros servicios.</p>
         </section>
         <section id="contacto">
-            <h2>Contacta con Nosotros</h2>
-            <p>Aquí puedes ponerte en contacto con nosotros.</p>
+            <h2>Contacto</h2>
+            <p>Puedes contactarnos a través de este formulario.</p>
         </section>
         <section class="testimonials">
-            <div class="testimonial">
-                <img src="testimonial1.jpg" alt="Testimonial 1">
-                <p>"¡Excelente servicio!" - Cliente 1</p>
-            </div>
-            <div class="testimonial">
-                <img src="testimonial2.jpg" alt="Testimonial 2">
-                <p>"Recomiendo muy fuerte a este sitio web." - Cliente 2</p>
-            </div>
-            <div class="testimonial">
-                <img src="testimonial3.jpg" alt="Testimonial 3">
-                <p>"Lo he utilizado varias veces y siempre estuvo perfecto." - Cliente 3</p>
-            </div>
+            <h2>Testimonios</h2>
+            <ul>
+                <li>
+                    <p>"Excelente servicio, recomiendo!"</p>
+                    <p>- Cliente 1</p>
+                </li>
+                <li>
+                    <p>"¡Mucho gusto! Me encantó la experiencia."</p>
+                    <p>- Cliente 2</p>
+                </li>
+                <li>
+                    <p>"¡Herramientas increíbles!"</p>
+                    <p>- Cliente 3</p>
+                </li>
+            </ul>
         </section>
     </main>
 </body>
