@@ -3,57 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bienvenida a nuestra panadería</title>
+    <title>Sitio Web Ejemplo</title>
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
             margin: 0;
             padding: 0;
         }
-        .container {
-            max-width: 800px;
-            margin: 50px auto;
-            background-color: #fff;
-            padding: 20px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-        h1 {
-            color: #333;
+        header {
+            background-color: #4B0082;
+            color: #fff;
             text-align: center;
+            padding: 1em 0;
         }
-        p {
-            color: #666;
-            text-align: center;
-        }
-        .menu {
-            list-style-type: none;
-            padding: 0;
+        nav {
             display: flex;
             justify-content: center;
         }
-        .menu li {
-            margin: 0 10px;
-        }
-        .menu a {
+        nav a {
+            display: block;
+            padding: 10px 20px;
             text-decoration: none;
-            color: #333;
+            color: #fff;
+            font-weight: bold;
         }
-        .menu a:hover {
-            text-decoration: underline;
+        nav a:hover {
+            background-color: #3B0061;
+        }
+        main {
+            padding: 20px;
+        }
+        .testimonials {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .testimonial {
+            border: 1px solid #ddd;
+            padding: 20px;
+            width: 300px;
+        }
+        .testimonial p {
+            margin: 0;
+        }
+        .testimonial img {
+            width: 100%;
+            border-radius: 50%;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Bienvenido a nuestra panadería</h1>
-        <p>Aquí encontrarás una variedad de sabrosas y frescas panaderías. ¡Comen ya!</p>
-        <ul class="menu">
-            <li><a href="#">Pan de Muerto</a></li>
-            <li><a href="#">Bollos de Leche</a></li>
-            <li><a href="#">Panes de Maíz</a></li>
-            <li><a href="#">Galletas Saladas</a></li>
-        </ul>
-    </div>
+    <header>
+        <h1>Sitio Web Ejemplo</h1>
+    </header>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <main>
+        <section id="inicio">
+            <h2>Bienvenido a nuestra página web</h2>
+            <p>Descubre todo lo que necesitas en nuestro sitio web.</p>
+        </section>
+        <section id="servicios">
+            <h2>Nuestros Servicios</h2>
+            <p>Aquí encontrarás información sobre nuestros servicios.</p>
+        </section>
+        <section id="contacto">
+            <h2>Contacta con Nosotros</h2>
+            <p>Aquí puedes ponerte en contacto con nosotros.</p>
+        </section>
+        <section class="testimonials">
+            <div class="testimonial">
+                <img src="testimonial1.jpg" alt="Testimonial 1">
+                <p>"¡Excelente servicio!" - Cliente 1</p>
+            </div>
+            <div class="testimonial">
+                <img src="testimonial2.jpg" alt="Testimonial 2">
+                <p>"Recomiendo muy fuerte a este sitio web." - Cliente 2</p>
+            </div>
+            <div class="testimonial">
+                <img src="testimonial3.jpg" alt="Testimonial 3">
+                <p>"Lo he utilizado varias veces y siempre estuvo perfecto." - Cliente 3</p>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

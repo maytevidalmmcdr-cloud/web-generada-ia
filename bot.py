@@ -1,5 +1,6 @@
 ﻿import os
 import re
+import subprocess
 import time
 import requests
 
@@ -37,6 +38,18 @@ def responder_telegram(chat_id: int, texto: str) -> None:
     )
 
 
+def subir_a_github(mensaje_commit: str) -> None:
+    subprocess.run(["git", "add", "."], check=True)
+    commit = subprocess.run(
+        ["git", "commit", "-m", mensaje_commit],
+        capture_output=True,
+        text=True,
+    )
+    if commit.returncode != 0 and "nothing to commit" not in (commit.stdout + commit.stderr).lower():
+        raise RuntimeError(commit.stderr.strip() or commit.stdout.strip())
+    subprocess.run(["git", "push", "origin", "main"], check=True)
+
+
 def main() -> None:
     offset = None
     print("Bot escuchando mensajes en Telegram...", flush=True)
@@ -72,14 +85,17 @@ def main() -> None:
                 ruta_archivo = os.path.join(CARPETA_WEB, "index.html")
                 with open(ruta_archivo, "w", encoding="utf-8") as f:
                     f.write(html)
-                responder_telegram(chat_id, f"Listo. Guardé la página en {ruta_archivo}.")
-                print(f"Guardado en {ruta_archivo}", flush=True)
+                subir_a_github(f"Actualizar web: {texto[:50]}")
+                responder_telegram(
+                    chat_id,
+                    f"Listo. Guardé la página en {ruta_archivo} y la subí a GitHub.",
+                )
+                print(f"Guardado y subido a GitHub: {ruta_archivo}", flush=True)
             except Exception as e:
                 responder_telegram(chat_id, f"Ocurrió un error: {e}")
-                print(f"Error al generar/guardar: {e}", flush=True)
+                print(f"Error al generar/subir: {e}", flush=True)
         time.sleep(1)
 
 
 if __name__ == "__main__":
     main()
-
